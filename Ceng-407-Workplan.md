@@ -1,1 +1,0 @@
-[Ceng 407 Workplan](https://drive.google.com/file/d/1y85_Rl5GgXg0hx6cXV-6ZUIbeiN2eKki/view?usp=sharing)
