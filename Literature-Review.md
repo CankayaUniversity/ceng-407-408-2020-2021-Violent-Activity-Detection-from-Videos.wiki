@@ -3,7 +3,7 @@
 > ### (c1611022, c1611023, c1611053)@student.cankaya.edu.tr 
 > ### Department of Computer Engineering, Cankaya University Nov 5, 2020, Version 1.0
 
-##[Abstract](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Literature-Review#abstract)
+## [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Literature-Review#abstract)
 ## [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Literature-Review#1-introduction)
 ## [Common Findings](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Literature-Review#2-common-findings)
 ## [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Literature-Review#3-related-work)
