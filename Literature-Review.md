@@ -95,3 +95,80 @@ In this study of Giannakopoulos et al., aimed to reveal the violent scenes in mo
 
 In this study of Giannakopoulos et al., the problem of perception of violence is discussed by using some popular frame-level sound properties from the time and frequency domain in the audio data. Support Vector Machine classifier that decides according to violence is fed as input with some of the calculated feature statistics. The results obtained according to this study reveal the feasibility of the approach and better performance can be observed. (Giannakopoulos, Kosmopoulos, Aristidou, & Theodoridis, 2006)
 
+In this study of de Souza et al., an assessment of the importance of local spatial-temporal properties is presented by a cross-validation method. A violence detector is presented using linear support vector machines on the concept of visual codebooks. As a result, it is seen that motion models are very important to distinguish violence from normal motion compared to visual descriptors based solely on the space field. (de Souza, Chavez, do Valle Jr., & de A. Araujo, 2010)
+
+In this study of Hassner et al., an approach is aimed to detect violent movements in images on surveillance video cameras in real-time. The statistics collected for short frame sequences based on the change of flow vector sizes over time are typified by the Violent Flows descriptor. Using linear SVM, VIF descriptors are categorized as violent or non-violent. It sets out standard comparisons designed to test the accuracy of time perception and classification as violent or non-violent. (Hassner, Itcher, & Kliper-Gross, 2012)
+
+In this study of Gong et al., which aims to make a three-stage determination of violence, firstly, potential violence is determined according to the universal film rules. A semi-controlled cross-feature learning (SCFL) technique is used that can use untagged data to combine different types of features and improve classification performance. Then, the detection of conventional sound effects related to the violence and the classification of different sound events are made representative with a shot-based severity score. Finally, the possibilities in the first two stages are integrated as reinforcement to create the final inference. (Gong, Wang, Jiang, Huang, & Gao, 2008)
+
+In this study of Goto & Aoki, a new approach is put forward in the perception of violent scenes with machine learning of visual and auditory features. It is aimed to maximize the modality of videos with multiple kernel learning. In this context, implicit learning is applied. A study is presented in which mid-level Violence Clustering is recommended. This study adopts the violence score calculation approach for shooting. (Goto & Aoki, 2014)
+
+In this study of Datta et al., aimed at detecting human violence, movement trajectory information, and orientation information of a person's limbs are used to detect violence. The direction and magnitude of motion are considered to define an Acceleration Measure Vector(AVM). It is presented as the temporal derivative of AVM in the resulting jolt. (Datta, Shah, & Lobo, 2002)
+
+In this project Ye et al., it is aimed to detect school violence. It was aimed to detect moving targets in the foreground with the KNN (K-Nearest Neighbor) method. Later, the detected targets were processed by morphological processing methods. Using the rectangular frame method around the moving targets, the optical flow properties, which aim to optimize the differences between daily life and violent activities, have been extracted. Relief-F Wrapper algorithms are used to reduce the feature size. SVM was applied as a classifier. To improve the performance, a DT-SVM (Decision Tree-SVM) two-layer classifier was developed, so the accuracy reached 97.6%. Daily life activities including school violence and campus sports were used as a dataset. (Ye, Wang, Ferdinando, Seppanen, & Alasaarela, 2018)
+
+# 4. Conclusion
+
+As a result, in the researches and articles we examined, we concluded that action recognition and computer vision, the algorithms, and datasets used in this context, often have a common point. In this literature review, there has been a preliminary study about which method will be more usable for us and which datasets will be more efficient by keeping the abundance of articles and our field of research broad.
+
+# 5. References
+
+Acar, E., Hopfgartner, F., & Albayrak, Ş. (2016). Breaking Down Violence Detection: Combining Divide-et-Impera and Coarse-to-Fine Strategies. Neurocomputing, s. 225-237.
+
+Accattoli, S., Sernani, P., Falcionelli, N., Mekuria, D. N., & Dragon, A. F. (2020). Violence Detection in Videos by Combining 3D Convolutional Neural Networks and Support Vector Machines. Applied Artificial Intelligence, s. 1-16. doi:https://doi.org/10.1080/08839514.2020.1723876
+
+Bernejo, E., Deniz, O., Bueno, G., & Sukthankar, R. (2011). Violence Detection in Video Using Computer Vision Techniques. In CAIP, s. 332-339.
+
+Bilinski, P., & Bremond, F. (2016). Human Violence Recognition and Detection in Surveillance Videos.
+
+Chen, L. H., Su, C. W., & Hsu, H. W. (2011). Violent Scene Detection In Movies. International Journal of Pattern Recognition and Arti¯cial Intelligence, 25(8), s. 1161-1172. doi:10.1142/S0218001411009056
+
+Dai, Q., Zhao, R.-W., Wu, Z., Wang, X., Gu, Z., Wu, W., & Jiang, Y.-G. (2015). Detecting Violent Scenes and Affective Impact in Movies with Deep Learning. Fudan-Huawei at MediaEval.
+
+Datta, A., Shah, M., & Lobo, N. D. (2002). Person-on-Person Violence Detection in Video Data . Datta, A., Shah, M., & Da Vitoria Lobo, N. (n.d.). Person-on-person violence detection in video dSupported by User Interaction for Service Robots, s. 433-438.
+
+de Souza, F. D., Chavez, G. C., do Valle Jr., E. A., & de A. Araujo, A. (2010). Violence Detection in Video Using Spatio-Temporal Features. De Souza, F. D. M., Cha, G. C., do Valle, E. A., & de A Araujo, A. (2010). Violence Detection in Video Using Spatio-TemporalSIBGRAPI Conference on Graphics, Patterns and Images.
+
+Demarty, C. -H., Ionescu, B., Jiang, Y. -G., Quang, V. L., Schedl, M., & Penet, C. (2014). Benchmarking Violent Scenes Detection in Movies. Demarty, C.-H., Ionescu, B., Jiang, Y.-G., Q2014 12th International Workshop on Content-Based Multimedia Indexing (CBMI). doi:10.1109/cbmi.2014.6849827
+
+Febin, I. P., Jayasree, K., & Joy, P. T. (2019). Violence detection in videos for an intelligent surveillance system using MoBSIFT and movement fltering algorithm. Pattern Analysis and Applications. doi:10.1007/s10044-019-00821-3
+
+Gao, Y., Liu, H., Sun, X., Wang, C., & Liu, Y. (2016). Violence detection using Oriented VIolent Flows. Image and Vision Computing.
+
+Giannakopoulos , T., Kosmopoulos, D., Aristidou, A., & Theodoridis, S. (2006). Violence Content Classification Using Audio Features. Lecture Notes in Computer Science, s. 502-507.
+
+Giannakopoulos, T., Makris, A., Kosmopoulos, D., Perantonis, S., & Theodoridis, S. (2010). Audio-Visual Fusion for Detecting Violent Scenes in Videos. Lecture Notes in Computer Science, s. 91-100.
+
+Gong, Y., Wang, W., Jiang, S., Huang, Q., & Gao, W. (2008). Detecting Violent Scenes in Movies by Auditory and Visual Cues. Gong, Y., Wang, W., Jiang, S., Huang, Q., & Gao, W. (2008). Detecting Violent Scenes in MovieLecture Notes in Computer Science, s. 317-326.
+
+Goto, S., & Aoki, T. (2014). Violent Scenes Detection Using Mid-Level Violence Clustering. Computer Science & Information Technology (CS & IT) , s. 283-296.
+
+Gu, C., Wu, X., & Wang, S. (2020). Violent Video Detection Based on Semantic Correspondence. IEEE Access. doi:10.1109/ACCESS.2020.2992617
+
+Hassner, T., Itcher, Y., & Kliper-Gross, O. (2012). Violent Flows: Real-Time Detection of Violent Crowd Behavior. Hassner, T., Itcher, Y., & Kliper-Gross, O. (2012). Violent flows: Real-timeIEEE Computer Society Conference on Computer Vision and Pattern Recognition Workshops.
+
+Kaya, A., & Keçeli, A. S. (tarih yok). Violent activity detection with transfer. Electronics Letter, 53(15), s. 1047-1048.
+
+Khan, M., Tahir, M. A., & Ahmed, Z. (2018). Detection of Violent Content in Cartoon Videos using Multimedia Content Detection Techniques. 2018 IEEE 21st International Multi-Topic Conference (INMIC).
+
+Lin, J., & Wang, W. (2009). Weakly-Supervised Violence Detection in Movies with Audio and Video Based Co-training . Advances in Multimedia Information Processing-PCM, s. 930-935.
+
+Lloyd, K., Rosin, P. L., Marshall, D., & Moore, S. C. (2016). Detecting Violent Crowds using Temporal Analysis of GLCM Texture. arXiv preprint arXiv.
+
+Mahmoodi, J., & Salajeghe, A. (2019). A classification method based on optical flow for violence detection. Expert Systems With Application, 127, s. 121-127.
+
+Mu, G., Cao, H., & Jin, Q. (2016). Violent Scene Detection Using Convolutional Neural Networks and Deep Audio Features. Pattern Recognition, s. 451-463. doi:10.1007/978-981-10-3005-5 37
+
+Soliman, M. M., Kamal, M. H., El-Massih Nashed, M. A., Mostafa, Y. M., Chawky, B. S., & Khattab, D. (2019). Violence Recognition from Videos using Deep Learning Techniques. 2019 IEEE Ninth International Conference on Intelligent Computing and Information Systems (ICICIS). doi:10.1109/ICICIS46948.2019.9014714
+
+Song, W., Zhang, D., Zhao, X., Yu, J., Zheng, R., & Wang, A. (2019). A Novel Violent Video Detection Scheme Based on Modified 3D Convolutional Neural Networks. IEEE Access, s. 39172-39179.
+
+Sudhakaran, S., & Lanz, O. (2017). Learning to Detect Violent Videos using Convolutional Long Short-Term. In Proc. 14th IEEE International Conference on Advanced Video and Signal Based Surveillance .
+
+Xu, L., Gong, C., Yang, J., Wu, Q., & Yao, L. (2014). VIOLENT VIDEO DETECTION BASED ON MoSIFT FEATURE AND SPARSE CODING. 2014 IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), s. 3538-3542.
+
+Ye, L., Wang, L., Ferdinando, H., Seppanen, T., & Alasaarela, E. (2018). A Video-Based DT–SVM School Violence Detecting Algorithm. Sensors, 20(7).
+
+Zajdel, W., Krijnders, J. D., Andringa, T., & Gavrila, D. M. (2007). CASSANDRA: audio-video sensor fusion for aggression detection. In: IEEE Conference on Advanced Video and Signal Based Surveillance, s. 200-205.
+
+Zhou, P., Ding, Q., Luo, H., & Hou, X. (2017). Violent Interaction Detection in Video Based on Deep. J. Phys. Conf. Ser.
