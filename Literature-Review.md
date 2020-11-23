@@ -17,7 +17,7 @@ Action recognition is a sub-branch of Computer vision and it has been studied in
 Keywords: Action recognition, Computer vision, Violent detection, Deep learning, Violent detection from videos, Surveillance system, Recognition.
 
 # 1. Introduction
-Computer vision is trying to perform tasks or functions that a person can do visually in a computerized environment. It is the decision-making process based on digital images or video images in a way that the human can decide. Computer vision uses the methods of creating, processing, analyzing, and making meaning of the digital image to produce information numerically or symbolically on the image.
+Trying to reveal tasks or functions that can be done visually in a computerized environment can be called computer vision. Decision-making is human-oriented and depend on digital images or video images. Computer vision is used to reveal information production using the methods of analyzing, creating, processing and interpreting the digital image. 
 
 Recognition, on the other hand, is subordinate to the topics such as computer vision, image processing, machine learning, and deep learning, and after the images are taken, it is the determination of whether they contain an object, feature, or activity according to a certain problem.
 
@@ -40,17 +40,7 @@ In this study of Febin et al., since Temporal Derivative provides a fast, but ve
 
 In this study of Song et al., the three-dimensional Convolutional Neural Networks (3D ConvNet) method was used for action recognition, and a new scheme was prepared with preprocessing, making the 3D ConvNet method more effective. It was examined according to the video lengths and patterns. According to the experimental result, 99.62% in a hockey fight, 99.97% in movies, and 94.3% in crowd intensity. (Song, ve diğerleri, 2019)
 
-Hockey fight: This dataset was collected by Bermejo et al.This dataset uses 1,000 images from the National Hockey League. Each image consists of an average of 2 seconds and 41 frames and is divided into two as no fight and no fight.
-
-Movies: In this dataset, 200 videos are used and there is half rate fighting content.
-
-Crowd violence: This dataset was collected by Hassner et al. in 2014. This dataset is used to classify crowded environments.
-
 In this Project of Mahmoodi & Salajeghe, classification algorithms are based on detecting the severity. Histogram of the Optical flow Magnitude and Orientation (HOMO) method was used to improve the insufficiency of existing applications. In preprocessing, first, the gray tones of the entered data are distinguished, then the optical flow size and direction of each pixel are compared. According to the threshold values of the compared pixels, 6 binary indicators are classified using the Support Vector Machine method and MATLAB (Mahmoodi & Salajeghe, 2019).
-
-Datasets used:
-
-The Hockey Fight: 1000 images are used in this dataset. Each image is between 1.74 seconds and 2.06 seconds in length and consists of 41 frames.
 
 In this article of Chen et al., aims to reduce the effects of violent scenes in movies on children, and it is divided into violent perception, action scene perception, and bloody frame perception. The movie was divided into scenes and Support Vector Machines were used for classification. Facial, blood, and movement information were distinctive features to identify scenes with violent content. In the experimental results, it was determined that the method was successful (Chen, Su, & Hsu, 2011).
 
@@ -66,17 +56,9 @@ In this article of Gu et al., a new model for perception of violence is proposed
 
 In this study of Accattoli et al., it is aimed to reduce the rate of error in perception of violence with software that is smart compared to the human factor in video surveillance. To achieve this, a solution based on 3D Convolutional Neural Network has been proposed for detecting aggressive movements. Hockey Fight, Crowd Violence and Movie Violence datasets used in most of the other studies gave positive results (Accattoli, Sernani, Falcionelli, Mekuria, & Dragon, 2020).
 
-In this article of Soliman et al., LSTM with VGG-16, which is a pre-trained model on ImageNet, is used. Also, RGB as a neural network for violent images in the video, a Real-Life Violence Situations (RLVS) dataset of 2000 videos was created to provide better results of the proposed model and to minimize the disadvantages of the previously used datasets. Other used datasets:
+In this article of Soliman et al., LSTM with VGG-16, which is a pre-trained model on ImageNet, is used. Also, RGB as a neural network for violent images in the video, a Real-Life Violence Situations (RLVS) dataset of 2000 videos was created to provide better results of the proposed model and to minimize the disadvantages of the previously used datasets.(Soliman, ve diğerleri, 2019).
 
-1) The Hockey Dataset: consist of 1000 videos divided into 500 violence and 500 non-violence videos
-
-2) Movie Dataset: consists of 200 videos divided into 100 violence and 100 non-violence
-
-videos.
-
-3) Violent-Flow dataset: consists of 246 videos that contain crowd scenes of a fight between persons (Soliman, ve diğerleri, 2019).
-
-In this project of Bernejo et al., MoSIFT, an extension of the SIFT image identifier, was used for video recognition. It extracts histograms of the directional gradients in the standard SIFT image. It has been used because it is more successful than others. Also, BOW was preferred. The bag of words method represents each video sequence as a histogram on a visual word. It has been observed that this method defines the content of violence in the fighting sequences 90%. KTH are datasets used to detect actions such as walking, running, INRIA IXMAS, CAVIAR, acts of violence. This project also utilized 100 video hockey datasets from the National Hockey League (NHL) (Bernejo, Deniz, Bueno, & Sukthankar, 2011).
+In this project of Bernejo et al., MoSIFT, an enlargement of the SIFT image identifier, was used for video recognition. It extracts histograms of the directional gradients in the standard SIFT image. It has been used because it is more successful than others. Also, BOW was preferred. The bag of words method represents each video sequence as a histogram on a visual word. It has been observed that this method defines the content of violence in the fighting sequences 90%. KTH are datasets used to detect actions such as walking, running, INRIA IXMAS, CAVIAR, acts of violence. This project also utilized 100 video hockey datasets from the National Hockey League (NHL) (Bernejo, Deniz, Bueno, & Sukthankar, 2011).
 
 In this study of Xu et al., MoSIFT algorithm is used. However, Kernel Density Estimation (KDE) was used to increase the percentage of success and it was aimed to distinguish the videos better. SVM was used with the Sparse coding method. The hockey and crowd violence dataset was used for this method, achieving nearly 94% success (Xu, Gong, Yang, Wu, & Yao, 2014).
 
