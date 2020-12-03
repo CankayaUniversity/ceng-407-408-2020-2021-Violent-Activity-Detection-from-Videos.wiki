@@ -1,34 +1,34 @@
 >  # Software Requirements Specification
 > >  ## VADS: Violent Activity Detection System
 > > >  ### Arda Efe ŞEN – 201611053 
-> > >  ### Özgün Güler 201611023 
-> > >  ### Esin Gökçe – 201611022
+> > >  ### Özgün GÜLER - 201611023 
+> > >  ### Esin GÖKÇE – 201611022
 > > >  ### Version 1.0
 > > >  ### 4/12/2020
 
 # Table of Contents
-### [1 Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#1--introduction-1)	
-> ### [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#11-purpose-1)	
-> ### [1.2  Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#12--scope-1)	
-> ### [1.3 Definitions, Abbreviations, Acronyms](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#13-definitions-abbreviations-acronyms-1)	
-> ### [1.4 Overview](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#14-overview-1)	
-> ### [2 Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#2-overall-description-1)	
-> ### [2.1 Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#21-product-perspective-1)	
-> ### [2.2 Product functions	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#22-product-functions-1)
-> ### [2.3 User characteristics](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#23-user-characteristics-1)	
-> ### [2.4 Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#24-constraints-1)	
-> ### [2.5 Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#25-assumptions-and-dependencies-1)	
-### [3 Specific Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#3-specific-requirements-1)	
-> ### [3.1 External Interface Requirements	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#31-external-interface-requirements-1)
+# [1 Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#1--introduction-1)	
+> ## [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#11-purpose-1)	
+> ## [1.2  Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#12--scope-1)	
+> ## [1.3 Definitions, Abbreviations, Acronyms](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#13-definitions-abbreviations-acronyms-1)	
+> ## [1.4 Overview](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#14-overview-1)	
+ # [2 Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#2-overall-description-1)	
+> ## [2.1 Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#21-product-perspective-1)	
+> ## [2.2 Product functions	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#22-product-functions-1)
+> ## [2.3 User characteristics](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#23-user-characteristics-1)	
+> ## [2.4 Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#24-constraints-1)	
+> ## [2.5 Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#25-assumptions-and-dependencies-1)	
+# [3 Specific Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#3-specific-requirements-1)	
+> ## [3.1 External Interface Requirements	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#31-external-interface-requirements-1)
 > > ### [3.1.1 User Interface](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#311-user-interface-1)	
 > > ### [3.1.2  Hardware Interface](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#312--hardware-interface-1)	
 > > ### [3.1.3 Software Interface](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#313-software-interface-1)	
-> ### [3.2 Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#32-functional-requirements-1)	
-> ### [3.3 Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#33-performance-requirements-1)	
-> ### [3.4 Security Requirements	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#34-security-requirements-1)
-> ### [3.5 Design Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#35-design-constraints-1)	
-> ### [3.6 Software System Attributes](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#36-software-system-attributes-1)		
-### [References	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#references-1)
+> ## [3.2 Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#32-functional-requirements-1)	
+> ## [3.3 Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#33-performance-requirements-1)	
+> ## [3.4 Security Requirements	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#34-security-requirements-1)
+> ## [3.5 Design Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#35-design-constraints-1)	
+> ## [3.6 Software System Attributes](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#36-software-system-attributes-1)		
+# [References	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Requirements-Specification#references-1)
 
 
 
