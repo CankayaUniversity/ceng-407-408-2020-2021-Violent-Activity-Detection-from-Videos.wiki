@@ -56,9 +56,11 @@ In general, Python programming language and the OpenCV framework used in Compute
 
 ## 2.3	Use Case 
 ![usecase](https://user-images.githubusercontent.com/47472451/103134842-2f3d9a00-46c5-11eb-8bc3-bd9f1d795dd5.jpg)
-* **Figure 1**: Use Case Diagram
 
-Use Case Description: 
+**Figure 1**: Use Case Diagram
+
+
+**Use Case Description:**
 
 
 As shown in the figure above, the VADS system starts with the user runs the program. The user does not need to register to enter the System. On the system side, the personal information, identities of the users are not recorded in the VADS system. The system's database contains only the videos in the dataset and the images created from these videos.
