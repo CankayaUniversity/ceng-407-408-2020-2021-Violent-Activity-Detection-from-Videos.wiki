@@ -3,9 +3,9 @@
 # Table of Contents
 # [1.Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#1introduction-1)	
 ## [1.1	Purpose	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#11purpose-1)
-## [1.2	Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#12scope) 
+## [1.2	Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#12scope-1)
 ## [1.3	Definitions, Abbreviations, Acronyms	](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#13definitions-abbreviations-acronyms-1)
-## [1.4	Overview ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#14overview-1)
+## [1.4	Overview](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#14overview-1) 
 # [2.Architecture Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#2architecture-design-1)	
 ## [2.1	Approach](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#21approach-1)	
 ## [2.2	Tools Used](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#22tools-used-1)	
