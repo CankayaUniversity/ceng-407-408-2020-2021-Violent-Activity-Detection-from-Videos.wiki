@@ -15,7 +15,7 @@
 ### [2.4.2 Interpolation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#242-interpolation-1)
 ### [2.4.3 Optical Flow](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#243-optical-flow-1)	
 ## [2.5 Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#25-interface-design-1)
-# [3. System Architecture](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#3system-architecture-1)
+#  [3. System Architecture](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#3system-architecture)
 ## [3.1	GUI Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#31gui-design-1)	
 ## [3.2	Datasets Available](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#32datasets-available-1)	
 # [4 Reference](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Software-Design-Description#4reference-1)
