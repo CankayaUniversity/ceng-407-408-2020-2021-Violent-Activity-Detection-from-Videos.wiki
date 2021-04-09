@@ -34,14 +34,21 @@ VADS is targeted as a system working on simulation-based security systems. The  
 
 ## 1.3	Definitions, Abbreviations, Acronyms
 
-|TERMS  | DEFİNİTİONS|
+|TERMS  | DEFINITIONS|
 | ------------- | ------------- |
 | SRS | Software System Requirements |
 | SDD | Software Design Document |
 | PyCharm | The Python IDE |
 | OpenCV | The Python Framework |
+| TensorFlow | The Python Framework |
 | VADS | Violent Activity Detection System |
 | IDE | Integrated Development Environment |
+| GUI | Graphical User Interface |
+| NumPy | The Python Library |
+| Tkinter | GUI tool |
+
+
+
 
 ## 1.4	Overview
 This document contains specific sections about the software design description. The first chapter includes information on how the software is developed. The second chapter gives information about architecture design and tools used. The third chapter shows and explains the System Architecture. 
@@ -49,10 +56,10 @@ This document contains specific sections about the software design description. 
 # 2	Architecture Design 
 
 ## 2.1	Approach
-VADS project is a surveillance system based simulation project. Each image used in this project taken from the videos registered in the System. Each of these images is assumed to be from a surveillance system. In this context, the conceptual model used in this project. A conceptual model's main purpose is to make the basic function or functions of a developed system observable. The conceptual model, generally used in simulation development studies, provides an easy and proper understanding of the problem. Conceptual models have an essential role in determining the scope of specific work to be done in developing simulation systems that are both technical and manageable. The VADS project is a simulation of a security system project due to the inadequacy of cost and equipment and designed with a Conceptual Model.
+VADS project is a surveillance system-based simulation project. Each image used in this project taken from the videos registered in the System. Each of these images is assumed to be from a surveillance system. In this context, the conceptual model used in this project. A conceptual model's main purpose is to make the basic function or functions of a developed system observable. The conceptual model, generally used in simulation development studies, provides an easy and proper understanding of the problem. Conceptual models have an essential role in determining the scope of specific work to be done in developing simulation systems that are both technical and manageable. The VADS project is a simulation of a security system project due to the inadequacy of cost and equipment and designed with a Conceptual Model.
 
 ## 2.2	Tools Used
-In general, Python programming language and the OpenCV framework used in Computer vision has been used. The merging of images plays a role in splitting each image into a specific frame and processing these frames by Machine learning algorithms. At this point, PyCharm is used for the IDE.
+In general, Python programming language, OpenCV and TensorFlow framework used in Computer vision have been used. The merging of images plays a role in splitting each image into a specific frame and processing these frames by Machine learning algorithms. At this point, PyCharm is used for the IDE. Numpy library and GUI tool Tkinter are used for the interface of the system.
 
 ## 2.3	Use Case 
 ![usecase](https://user-images.githubusercontent.com/47472451/103134842-2f3d9a00-46c5-11eb-8bc3-bd9f1d795dd5.jpg)
