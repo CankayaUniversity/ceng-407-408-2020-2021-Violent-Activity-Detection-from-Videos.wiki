@@ -1,5 +1,5 @@
-# [ 1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#1introduction-1)
-## [ 1.1 	Version Control](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#11-version-control-1)
+#  [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#11-version-control-1)
+##  [1.1 Version Control](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#11-version-control-1)
 ## [1.2 	Overview](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#12-overview-1)
 ## [1.3 	Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#13-scope-1)
 ## [1.4 	Terminology](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#14-terminology-1)
