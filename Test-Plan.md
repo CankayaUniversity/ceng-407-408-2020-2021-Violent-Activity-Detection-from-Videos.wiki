@@ -88,6 +88,7 @@ If the learning rate is too low, overfitting may occur. Large learning rates hel
 **Regularization:**
 
 The primary reason for overfitting is that the model learns even the smallest details contained in the data. Therefore, after learning all the possible patterns it can find, the model tends to perform extremely well in the training set but fails to perform well in development and test sets. It dissipates when it encounters data that has never been seen before.
+
 One way to avoid overfitting is to reduce the complexity of the model. And, this is the function of regulation. When we set the regularization parameter to a large value, the reduction in weights will be greater during the gradient descent update. Therefore, most hidden units must have weights close to zero.
 
 **Depth of Layers:**
