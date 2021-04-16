@@ -4,7 +4,7 @@
 ## [1.3 	Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#13-scope-1)
 ## [1.4 	Terminology](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#14-terminology-1)
 # [2.	Features To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#2features-to-be-tested-1)
-# [3.	Features Not To Be Tested ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#3features-not-to-be-tested-1)
+# [3.    Features Not To Be Tested ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#3features-not-to-be-tested-1)
 # [4.	Item Pass/Fail Criteria](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#4item-passfail-criteria-1)
 # [5.	References](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#5references-1)
 
