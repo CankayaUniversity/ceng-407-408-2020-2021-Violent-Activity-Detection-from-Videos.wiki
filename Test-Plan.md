@@ -1,15 +1,15 @@
-# 1.	INTRODUCTION
-## 1.1 	Version Control
-## 1.2 	Overview
-## 1.3 	Scope
-## 1.4 	Terminology
-# 2.	FEATURES TO BE TESTED
-# 3.	FEATURES NOT TO BE TESTED
-# 4.	ITEM PASS/FAIL CRITERIA
-# 5.	REFERENCES
+# [ 1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#1introduction-1)
+## [ 1.1 	Version Control](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#11-version-control-1)
+## [1.2 	Overview](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#12-overview-1)
+## [1.3 	Scope](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#13-scope-1)
+## [1.4 	Terminology](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#14-terminology-1)
+# [2.	Features To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#2features-to-be-tested-1)
+# [3.	Features Not To Be Tested ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#3features-not-to-be-tested-1)
+# [4.	Item Pass/Fail Criteria](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#4item-passfail-criteria-1)
+# [5.	References](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Violent-Activity-Detection-from-Videos/wiki/Test-Plan#5references-1)
 
 
-# 1.	INTRODUCTION
+# 1.	Introduction
 ## 1.1 	Version Control
 ![table1](https://user-images.githubusercontent.com/47472451/115018079-16e5cb00-9ec0-11eb-871c-ef14d5211631.jpeg)
 ## 1.2 	Overview
@@ -23,7 +23,7 @@ This document includes information about the test plan of the Violent Activity D
 | SDD | Software Design Document |
 | VADS | Violent Activity Detection System |
 | GUI | Graphical User Interface |
-# 2.	FEATURES TO BE TESTED
+# 2.	Features To Be Tested
 In this section, we will describe our test plan and give general information about the features to be tested.
 
 In general, the data set we create consists of videos downloaded from the internet via YouTube. These videos are divided into violent content and normal content. For both contents, care has been taken to get the videos from a stationary camera. This is because the method used works correctly and we want the data set we created to give accurate results during the test. If the videos, provide the criteria we have determined, regardless of the video length, they are cut from the designated places and transferred to the relevant content.
@@ -95,14 +95,14 @@ One way to avoid overfitting is to reduce the complexity of the model. And, this
 Depth describes the number of layers in a neural network: The more layers there are, the deeper. It is important to start from 1 layer to solve our model and it may be necessary to increase the number gradually to deepen the model. This approach helps not to complicate the model from the very beginning.
 
 
-# 3.	FEATURES NOT TO BE TESTED
+# 3.	Features Not To Be Tested
 
 VADS is a simulation-based system that deals with the concepts of machine learning and computer vision. As we have stated in SRS and SDD, the system aims at detecting violent content or not. Therefore, created GUI requirements and created buttons will not be included in the test plan. Related to this, hardware requirements will not be included in the test plan.
 
-# 4.	ITEM PASS/FAIL CRITERIA
+# 4.	Item Pass/Fail Criteria
 In general, according to the metrics mentioned above, the functionality of the model will be sufficient for us if the accuracy is as high as possible and the loss is as low as possible.
 
-# 5.	REFERENCES
+# 5.	References
 
 [1] IS502_Group1_SRS_V2.0, December 12, 2009 
 
